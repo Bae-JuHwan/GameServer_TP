@@ -1,0 +1,20 @@
+Server listening on port 3500
+RPG_TEST_DATABASE_FIXTURE: in-memory only; no SQL connections
+Spawned 8000 potions.
+Spawned 4 town NPCs.
+READY load_test=0 sender=queued database=connected monsters=82000 potions=8000 npcs=4
+Client connected. playerId=1 startX=1218 startY=940
+Login playerName=persisted_fixture internalPlayerId=1
+Logout playerId=1
+Sender stopped queue_peak_bytes=209 overflows=0 send_failures=0
+Client connected. playerId=2 startX=733 startY=676
+Login playerName=persisted_fixture internalPlayerId=2
+Logout playerId=2
+Sender stopped queue_peak_bytes=91 overflows=0 send_failures=0
+Client connected. playerId=3 startX=1220 startY=888
+Client disconnected. playerId=3
+Sender stopped queue_peak_bytes=0 overflows=0 send_failures=0
+Client connected. playerId=4 startX=950 startY=719
+Login playerName=persisted_fixture internalPlayerId=4
+Logout playerId=4
+Sender stopped queue_peak_bytes=91 overflows=0 send_failures=0

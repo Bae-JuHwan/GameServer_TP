@@ -155,6 +155,7 @@
     <ClInclude Include="client_types.h" />
     <ClInclude Include="combat_helpers.h" />
     <ClInclude Include="input_helpers.h" />
+    <ClInclude Include="key_press_edges.h" />
     <ClInclude Include="map.h" />
     <ClInclude Include="monster_spawner.h" />
     <ClInclude Include="network_client.h" />

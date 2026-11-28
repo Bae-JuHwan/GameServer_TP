@@ -23,3 +23,8 @@
 *.user
 *.VC.db
 *.VC.opendb
+
+# Local load-test builds and Python caches
+.load-test/
+__pycache__/
+game-input.log

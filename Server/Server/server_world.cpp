@@ -1,4 +1,5 @@
 #include "server_world.h"
+#include "load_test_metrics.h"
 
 #include "protocol_2026.h"
 
@@ -145,7 +146,7 @@ bool SectionFromMapNumber(int number, int& sectionX, int& sectionY)
 void RandomOpenPositionInSection(int sectionX, int sectionY, short& x, short& y)
 {
 	static std::random_device randomDevice;
-	static std::mt19937 generator(randomDevice());
+	static std::mt19937 generator(LoadTestMode() ? 20261128u : randomDevice());
 	const int minX = MapSectionMinX(sectionX);
 	const int maxX = MapSectionMaxX(sectionX);
 	const int minY = MapSectionMinY(sectionY);

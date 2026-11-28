@@ -1,7 +1,18 @@
-﻿  코드를 생성하고 있습니다.
-  0 of 2803 functions ( 0.0%) were compiled, the rest were copied from previous compilation.
-    0 functions were new in current compilation
-    0 functions had inline decision re-evaluated but remain unchanged
+﻿  asset_loader.cpp
+  asset_paths.cpp
+  audio_manager.cpp
+  input_helpers.cpp
+  main.cpp
+  map.cpp
+  monster_spawner.cpp
+  network_client.cpp
+  render_helpers.cpp
+  text_helpers.cpp
+  world_utils.cpp
+  zone_helpers.cpp
+  코드를 생성하고 있습니다.
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+  All 2803 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
   코드를 생성했습니다.
   Client.vcxproj -> C:\Users\0412j\OneDrive\바탕 화면\4-1\GameServer\TermProject\Client\x64\Release\Client.exe
   'pwsh.exe'은(는) 내부 또는 외부 명령, 실행할 수 있는 프로그램, 또는

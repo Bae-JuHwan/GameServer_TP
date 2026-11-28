@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "client_configuration": "Debug x64",
+  "server_mode": "normal",
+  "sender": "queued",
+  "database": "in-memory fixture; not SQL",
+  "observed_fixture_level": 17,
+  "client_actions": [
+    "map",
+    "attack"
+  ],
+  "scope": "client command execution while connected; not combat performance or SQL verification"
+}

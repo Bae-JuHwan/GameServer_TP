@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "mode": "normal",
+  "sender": "queued",
+  "database": "in-memory fixture, not SQL",
+  "checks": [
+    "normal-mode login loads level 17 and saved status from fixture",
+    "fragmented/coalesced movement preserves request order and self updates",
+    "attack packet accepted; following chat processed on same session",
+    "skill effect broadcast delivered through production queued sender",
+    "logout/reconnect retains fixture position, level and unlock state",
+    "map-key style distant movement accepted and echoed",
+    "normal mode rejects malformed packet size without breaking server"
+  ],
+  "server_pid": 31060
+}

@@ -1,4 +1,5 @@
 #include "monster_ai.h"
+#include "load_test_metrics.h"
 
 #include "database.h"
 #include "packet_utils.h"
@@ -763,7 +764,7 @@ namespace {
 void MonsterAiLoop()
 {
 	std::random_device randomDevice;
-	std::mt19937 generator(randomDevice());
+	std::mt19937 generator(LoadTestMode() ? 20261128u : randomDevice());
 
 	while (true) {
 		std::this_thread::sleep_for(std::chrono::milliseconds(MonsterMoveMilliseconds));

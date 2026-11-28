@@ -1,0 +1,24 @@
+Server listening on port 3500
+Spawned 8000 potions.
+Spawned 4 town NPCs.
+READY load_test=1 monsters=82000 potions=8000 npcs=4
+Client connected. playerId=1 startX=805 startY=850
+Login playerName=load_00000 internalPlayerId=1
+Client connected. playerId=2 startX=810 startY=850
+Login playerName=load_00001 internalPlayerId=2
+Client connected. playerId=3 startX=815 startY=850
+Login playerName=load_00002 internalPlayerId=3
+Client connected. playerId=4 startX=820 startY=850
+Login playerName=load_00003 internalPlayerId=4
+Client connected. playerId=5 startX=825 startY=850
+Login playerName=load_00004 internalPlayerId=5
+Client disconnected. playerId=5
+Sender stopped queue_peak_bytes=307 overflows=0 send_failures=0
+Client disconnected. playerId=2
+Sender stopped queue_peak_bytes=145 overflows=0 send_failures=0
+Client disconnected. playerId=4
+Client disconnected. playerId=1
+Sender stopped queue_peak_bytes=91 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=253 overflows=0 send_failures=0
+Client disconnected. playerId=3
+Sender stopped queue_peak_bytes=199 overflows=0 send_failures=0

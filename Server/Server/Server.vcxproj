@@ -137,6 +137,7 @@
     <ClCompile Include="server_world.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="load_test_metrics.h" />
     <ClInclude Include="database.h" />
     <ClInclude Include="monster_ai.h" />
     <ClInclude Include="monster_spawner.h" />

@@ -47,6 +47,9 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="load_test_metrics.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
     <ClInclude Include="database.h">
       <Filter>헤더 파일</Filter>
     </ClInclude>

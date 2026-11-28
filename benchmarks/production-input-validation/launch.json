@@ -1,0 +1,8 @@
+{
+  "server_pid": 33492,
+  "client_pid": 26916,
+  "mode": "normal",
+  "sender": "queued",
+  "database": "in-memory fixture; not SQL",
+  "expected_level": 17
+}

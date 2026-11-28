@@ -1,0 +1,536 @@
+Server listening on port 3500
+Spawned 8000 potions.
+Spawned 4 town NPCs.
+READY load_test=1 monsters=82000 potions=8000 npcs=4
+Client connected. playerId=1 startX=805 startY=850
+Login playerName=load_00000 internalPlayerId=1
+Client connected. playerId=2 startX=810 startY=850
+Login playerName=load_00001 internalPlayerId=2
+Client connected. playerId=3 startX=815 startY=850
+Login playerName=load_00002 internalPlayerId=3
+Client connected. playerId=4 startX=820 startY=850
+Login playerName=load_00003 internalPlayerId=4
+Client connected. playerId=5 startX=825 startY=850
+Login playerName=load_00004 internalPlayerId=5
+Client connected. playerId=6 startX=830 startY=850
+Login playerName=load_00005 internalPlayerId=6
+Client connected. playerId=7 startX=835 startY=850
+Login playerName=load_00006 internalPlayerId=7
+Client connected. playerId=8 startX=840 startY=850
+Login playerName=load_00007 internalPlayerId=8
+Client connected. playerId=9 startX=845 startY=850
+Login playerName=load_00008 internalPlayerId=9
+Client connected. playerId=10 startX=850 startY=850
+Login playerName=load_00009 internalPlayerId=10
+Client connected. playerId=11 startX=855 startY=850
+Login playerName=load_00010 internalPlayerId=11
+Client connected. playerId=12 startX=860 startY=850
+Login playerName=load_00011 internalPlayerId=12
+Client connected. playerId=13 startX=865 startY=850
+Login playerName=load_00012 internalPlayerId=13
+Client connected. playerId=14 startX=870 startY=850
+Login playerName=load_00013 internalPlayerId=14
+Client connected. playerId=15 startX=875 startY=850
+Login playerName=load_00014 internalPlayerId=15
+Client connected. playerId=16 startX=880 startY=850
+Login playerName=load_00015 internalPlayerId=16
+Client connected. playerId=17 startX=885 startY=850
+Login playerName=load_00016 internalPlayerId=17
+Client connected. playerId=18 startX=890 startY=850
+Login playerName=load_00017 internalPlayerId=18
+Client connected. playerId=19 startX=895 startY=850
+Login playerName=load_00018 internalPlayerId=19
+Client connected. playerId=20 startX=900 startY=850
+Login playerName=load_00019 internalPlayerId=20
+Client connected. playerId=21 startX=905 startY=850
+Login playerName=load_00020 internalPlayerId=21
+Client connected. playerId=22 startX=910 startY=850
+Login playerName=load_00021 internalPlayerId=22
+Client connected. playerId=23 startX=915 startY=850
+Login playerName=load_00022 internalPlayerId=23
+Client connected. playerId=24 startX=920 startY=850
+Login playerName=load_00023 internalPlayerId=24
+Client connected. playerId=25 startX=925 startY=850
+Login playerName=load_00024 internalPlayerId=25
+Client connected. playerId=26 startX=930 startY=850
+Login playerName=load_00025 internalPlayerId=26
+Client connected. playerId=27 startX=935 startY=850
+Login playerName=load_00026 internalPlayerId=27
+Client connected. playerId=28 startX=940 startY=850
+Login playerName=load_00027 internalPlayerId=28
+Client connected. playerId=29 startX=945 startY=850
+Login playerName=load_00028 internalPlayerId=29
+Client connected. playerId=30 startX=950 startY=850
+Login playerName=load_00029 internalPlayerId=30
+Client connected. playerId=31 startX=955 startY=850
+Login playerName=load_00030 internalPlayerId=31
+Client connected. playerId=32 startX=960 startY=850
+Login playerName=load_00031 internalPlayerId=32
+Client connected. playerId=33 startX=965 startY=850
+Login playerName=load_00032 internalPlayerId=33
+Client connected. playerId=34 startX=970 startY=850
+Login playerName=load_00033 internalPlayerId=34
+Client connected. playerId=35 startX=975 startY=850
+Login playerName=load_00034 internalPlayerId=35
+Client connected. playerId=36 startX=980 startY=850
+Login playerName=load_00035 internalPlayerId=36
+Client connected. playerId=37 startX=985 startY=850
+Login playerName=load_00036 internalPlayerId=37
+Client connected. playerId=38 startX=990 startY=850
+Login playerName=load_00037 internalPlayerId=38
+Client connected. playerId=39 startX=995 startY=850
+Login playerName=load_00038 internalPlayerId=39
+Client connected. playerId=40 startX=800 startY=855
+Login playerName=load_00039 internalPlayerId=40
+Client connected. playerId=41 startX=805 startY=855
+Login playerName=load_00040 internalPlayerId=41
+Client connected. playerId=42 startX=810 startY=855
+Login playerName=load_00041 internalPlayerId=42
+Client connected. playerId=43 startX=815 startY=855
+Login playerName=load_00042 internalPlayerId=43
+Client connected. playerId=44 startX=820 startY=855
+Login playerName=load_00043 internalPlayerId=44
+Client connected. playerId=45 startX=825 startY=855
+Login playerName=load_00044 internalPlayerId=45
+Client connected. playerId=46 startX=830 startY=855
+Login playerName=load_00045 internalPlayerId=46
+Client connected. playerId=47 startX=835 startY=855
+Login playerName=load_00046 internalPlayerId=47
+Client connected. playerId=48 startX=840 startY=855
+Login playerName=load_00047 internalPlayerId=48
+Client connected. playerId=49 startX=845 startY=855
+Login playerName=load_00048 internalPlayerId=49
+Client connected. playerId=50 startX=850 startY=855
+Login playerName=load_00049 internalPlayerId=50
+Client connected. playerId=51 startX=855 startY=855
+Login playerName=load_00050 internalPlayerId=51
+Client connected. playerId=52 startX=860 startY=855
+Login playerName=load_00051 internalPlayerId=52
+Client connected. playerId=53 startX=865 startY=855
+Login playerName=load_00052 internalPlayerId=53
+Client connected. playerId=54 startX=870 startY=855
+Login playerName=load_00053 internalPlayerId=54
+Client connected. playerId=55 startX=875 startY=855
+Login playerName=load_00054 internalPlayerId=55
+Client connected. playerId=56 startX=880 startY=855
+Login playerName=load_00055 internalPlayerId=56
+Client connected. playerId=57 startX=885 startY=855
+Login playerName=load_00056 internalPlayerId=57
+Client connected. playerId=58 startX=890 startY=855
+Login playerName=load_00057 internalPlayerId=58
+Client connected. playerId=59 startX=895 startY=855
+Login playerName=load_00058 internalPlayerId=59
+Client connected. playerId=60 startX=900 startY=855
+Login playerName=load_00059 internalPlayerId=60
+Client connected. playerId=61 startX=905 startY=855
+Login playerName=load_00060 internalPlayerId=61
+Client connected. playerId=62 startX=910 startY=855
+Login playerName=load_00061 internalPlayerId=62
+Client connected. playerId=63 startX=915 startY=855
+Login playerName=load_00062 internalPlayerId=63
+Client connected. playerId=64 startX=920 startY=855
+Login playerName=load_00063 internalPlayerId=64
+Client connected. playerId=65 startX=925 startY=855
+Login playerName=load_00064 internalPlayerId=65
+Client connected. playerId=66 startX=930 startY=855
+Login playerName=load_00065 internalPlayerId=66
+Client connected. playerId=67 startX=935 startY=855
+Login playerName=load_00066 internalPlayerId=67
+Client connected. playerId=68 startX=940 startY=855
+Login playerName=load_00067 internalPlayerId=68
+Client connected. playerId=69 startX=945 startY=855
+Login playerName=load_00068 internalPlayerId=69
+Client connected. playerId=70 startX=950 startY=855
+Login playerName=load_00069 internalPlayerId=70
+Client connected. playerId=71 startX=955 startY=855
+Login playerName=load_00070 internalPlayerId=71
+Client connected. playerId=72 startX=960 startY=855
+Login playerName=load_00071 internalPlayerId=72
+Client connected. playerId=73 startX=965 startY=855
+Login playerName=load_00072 internalPlayerId=73
+Client connected. playerId=74 startX=970 startY=855
+Login playerName=load_00073 internalPlayerId=74
+Client connected. playerId=75 startX=975 startY=855
+Login playerName=load_00074 internalPlayerId=75
+Client connected. playerId=76 startX=980 startY=855
+Login playerName=load_00075 internalPlayerId=76
+Client connected. playerId=77 startX=985 startY=855
+Login playerName=load_00076 internalPlayerId=77
+Client connected. playerId=78 startX=990 startY=855
+Login playerName=load_00077 internalPlayerId=78
+Client connected. playerId=79 startX=995 startY=855
+Login playerName=load_00078 internalPlayerId=79
+Client connected. playerId=80 startX=800 startY=860
+Login playerName=load_00079 internalPlayerId=80
+Client connected. playerId=81 startX=805 startY=860
+Login playerName=load_00080 internalPlayerId=81
+Client connected. playerId=82 startX=810 startY=860
+Login playerName=load_00081 internalPlayerId=82
+Client connected. playerId=83 startX=815 startY=860
+Login playerName=load_00082 internalPlayerId=83
+Client connected. playerId=84 startX=820 startY=860
+Login playerName=load_00083 internalPlayerId=84
+Client connected. playerId=85 startX=825 startY=860
+Login playerName=load_00084 internalPlayerId=85
+Client connected. playerId=86 startX=830 startY=860
+Login playerName=load_00085 internalPlayerId=86
+Client connected. playerId=87 startX=835 startY=860
+Login playerName=load_00086 internalPlayerId=87
+Client connected. playerId=88 startX=840 startY=860
+Login playerName=load_00087 internalPlayerId=88
+Client connected. playerId=89 startX=845 startY=860
+Login playerName=load_00088 internalPlayerId=89
+Client connected. playerId=90 startX=850 startY=860
+Login playerName=load_00089 internalPlayerId=90
+Client connected. playerId=91 startX=855 startY=860
+Login playerName=load_00090 internalPlayerId=91
+Client connected. playerId=92 startX=860 startY=860
+Login playerName=load_00091 internalPlayerId=92
+Client connected. playerId=93 startX=865 startY=860
+Login playerName=load_00092 internalPlayerId=93
+Client connected. playerId=94 startX=870 startY=860
+Login playerName=load_00093 internalPlayerId=94
+Client connected. playerId=95 startX=875 startY=860
+Login playerName=load_00094 internalPlayerId=95
+Client connected. playerId=96 startX=880 startY=860
+Login playerName=load_00095 internalPlayerId=96
+Client connected. playerId=97 startX=885 startY=860
+Login playerName=load_00096 internalPlayerId=97
+Client connected. playerId=98 startX=890 startY=860
+Login playerName=load_00097 internalPlayerId=98
+Client connected. playerId=99 startX=895 startY=860
+Login playerName=load_00098 internalPlayerId=99
+Client connected. playerId=100 startX=900 startY=860
+Login playerName=load_00099 internalPlayerId=100
+Client connected. playerId=101 startX=905 startY=860
+Login playerName=load_00100 internalPlayerId=101
+Client connected. playerId=102 startX=910 startY=860
+Login playerName=load_00101 internalPlayerId=102
+Client connected. playerId=103 startX=915 startY=860
+Login playerName=load_00102 internalPlayerId=103
+Client connected. playerId=104 startX=920 startY=860
+Login playerName=load_00103 internalPlayerId=104
+Client connected. playerId=105 startX=925 startY=860
+Login playerName=load_00104 internalPlayerId=105
+Client connected. playerId=106 startX=930 startY=860
+Login playerName=load_00105 internalPlayerId=106
+Client connected. playerId=107 startX=935 startY=860
+Login playerName=load_00106 internalPlayerId=107
+Client connected. playerId=108 startX=940 startY=860
+Login playerName=load_00107 internalPlayerId=108
+Client connected. playerId=109 startX=945 startY=860
+Login playerName=load_00108 internalPlayerId=109
+Client connected. playerId=110 startX=950 startY=860
+Login playerName=load_00109 internalPlayerId=110
+Client connected. playerId=111 startX=955 startY=860
+Login playerName=load_00110 internalPlayerId=111
+Client connected. playerId=112 startX=960 startY=860
+Login playerName=load_00111 internalPlayerId=112
+Client connected. playerId=113 startX=965 startY=860
+Login playerName=load_00112 internalPlayerId=113
+Client connected. playerId=114 startX=970 startY=860
+Login playerName=load_00113 internalPlayerId=114
+Client connected. playerId=115 startX=975 startY=860
+Login playerName=load_00114 internalPlayerId=115
+Client connected. playerId=116 startX=980 startY=860
+Login playerName=load_00115 internalPlayerId=116
+Client connected. playerId=117 startX=985 startY=860
+Login playerName=load_00116 internalPlayerId=117
+Client connected. playerId=118 startX=990 startY=860
+Login playerName=load_00117 internalPlayerId=118
+Client connected. playerId=119 startX=995 startY=860
+Login playerName=load_00118 internalPlayerId=119
+Client connected. playerId=120 startX=800 startY=865
+Login playerName=load_00119 internalPlayerId=120
+Client connected. playerId=121 startX=805 startY=865
+Login playerName=load_00120 internalPlayerId=121
+Client connected. playerId=122 startX=810 startY=865
+Login playerName=load_00121 internalPlayerId=122
+Client connected. playerId=123 startX=815 startY=865
+Login playerName=load_00122 internalPlayerId=123
+Client connected. playerId=124 startX=820 startY=865
+Login playerName=load_00123 internalPlayerId=124
+Client connected. playerId=125 startX=825 startY=865
+Login playerName=load_00124 internalPlayerId=125
+Client connected. playerId=126 startX=830 startY=865
+Login playerName=load_00125 internalPlayerId=126
+Client connected. playerId=127 startX=835 startY=865
+Login playerName=load_00126 internalPlayerId=127
+Client connected. playerId=128 startX=840 startY=865
+Login playerName=load_00127 internalPlayerId=128
+Client connected. playerId=129 startX=845 startY=865
+Login playerName=load_00128 internalPlayerId=129
+Client connected. playerId=130 startX=850 startY=865
+Login playerName=load_00129 internalPlayerId=130
+Client connected. playerId=131 startX=855 startY=865
+Login playerName=load_00130 internalPlayerId=131
+Client connected. playerId=132 startX=860 startY=865
+Login playerName=load_00131 internalPlayerId=132
+Client connected. playerId=133 startX=865 startY=865
+Login playerName=load_00132 internalPlayerId=133
+Client connected. playerId=134 startX=870 startY=865
+Login playerName=load_00133 internalPlayerId=134
+Client connected. playerId=135 startX=875 startY=865
+Login playerName=load_00134 internalPlayerId=135
+Client connected. playerId=136 startX=880 startY=865
+Login playerName=load_00135 internalPlayerId=136
+Client connected. playerId=137 startX=885 startY=865
+Login playerName=load_00136 internalPlayerId=137
+Client connected. playerId=138 startX=890 startY=865
+Login playerName=load_00137 internalPlayerId=138
+Client connected. playerId=139 startX=895 startY=865
+Login playerName=load_00138 internalPlayerId=139
+Client connected. playerId=140 startX=900 startY=865
+Login playerName=load_00139 internalPlayerId=140
+Client connected. playerId=141 startX=905 startY=865
+Login playerName=load_00140 internalPlayerId=141
+Client connected. playerId=142 startX=910 startY=865
+Login playerName=load_00141 internalPlayerId=142
+Client connected. playerId=143 startX=915 startY=865
+Login playerName=load_00142 internalPlayerId=143
+Client connected. playerId=144 startX=920 startY=865
+Login playerName=load_00143 internalPlayerId=144
+Client connected. playerId=145 startX=925 startY=865
+Login playerName=load_00144 internalPlayerId=145
+Client connected. playerId=146 startX=930 startY=865
+Login playerName=load_00145 internalPlayerId=146
+Client connected. playerId=147 startX=935 startY=865
+Login playerName=load_00146 internalPlayerId=147
+Client connected. playerId=148 startX=940 startY=865
+Login playerName=load_00147 internalPlayerId=148
+Client connected. playerId=149 startX=945 startY=865
+Login playerName=load_00148 internalPlayerId=149
+Client connected. playerId=150 startX=950 startY=865
+Login playerName=load_00149 internalPlayerId=150
+Client connected. playerId=151 startX=955 startY=865
+Login playerName=load_00150 internalPlayerId=151
+Client connected. playerId=152 startX=960 startY=865
+Login playerName=load_00151 internalPlayerId=152
+Client connected. playerId=153 startX=965 startY=865
+Login playerName=load_00152 internalPlayerId=153
+Client connected. playerId=154 startX=970 startY=865
+Login playerName=load_00153 internalPlayerId=154
+Client connected. playerId=155 startX=975 startY=865
+Login playerName=load_00154 internalPlayerId=155
+Client connected. playerId=156 startX=980 startY=865
+Login playerName=load_00155 internalPlayerId=156
+Client connected. playerId=157 startX=985 startY=865
+Login playerName=load_00156 internalPlayerId=157
+Client connected. playerId=158 startX=990 startY=865
+Login playerName=load_00157 internalPlayerId=158
+Client connected. playerId=159 startX=995 startY=865
+Login playerName=load_00158 internalPlayerId=159
+Client connected. playerId=160 startX=800 startY=870
+Login playerName=load_00159 internalPlayerId=160
+Client connected. playerId=161 startX=805 startY=870
+Login playerName=load_00160 internalPlayerId=161
+Client connected. playerId=162 startX=810 startY=870
+Login playerName=load_00161 internalPlayerId=162
+Client connected. playerId=163 startX=815 startY=870
+Login playerName=load_00162 internalPlayerId=163
+Client connected. playerId=164 startX=820 startY=870
+Login playerName=load_00163 internalPlayerId=164
+Client connected. playerId=165 startX=825 startY=870
+Login playerName=load_00164 internalPlayerId=165
+Client connected. playerId=166 startX=830 startY=870
+Login playerName=load_00165 internalPlayerId=166
+Client connected. playerId=167 startX=835 startY=870
+Login playerName=load_00166 internalPlayerId=167
+Client connected. playerId=168 startX=840 startY=870
+Login playerName=load_00167 internalPlayerId=168
+Client connected. playerId=169 startX=845 startY=870
+Login playerName=load_00168 internalPlayerId=169
+Client connected. playerId=170 startX=850 startY=870
+Login playerName=load_00169 internalPlayerId=170
+Client connected. playerId=171 startX=855 startY=870
+Login playerName=load_00170 internalPlayerId=171
+Client connected. playerId=172 startX=860 startY=870
+Login playerName=load_00171 internalPlayerId=172
+Client connected. playerId=173 startX=865 startY=870
+Login playerName=load_00172 internalPlayerId=173
+Client connected. playerId=174 startX=870 startY=870
+Login playerName=load_00173 internalPlayerId=174
+Client connected. playerId=175 startX=875 startY=870
+Login playerName=load_00174 internalPlayerId=175
+Client connected. playerId=176 startX=880 startY=870
+Login playerName=load_00175 internalPlayerId=176
+Client connected. playerId=177 startX=885 startY=870
+Login playerName=load_00176 internalPlayerId=177
+Client connected. playerId=178 startX=890 startY=870
+Login playerName=load_00177 internalPlayerId=178
+Client connected. playerId=179 startX=895 startY=870
+Login playerName=load_00178 internalPlayerId=179
+Client connected. playerId=180 startX=900 startY=870
+Login playerName=load_00179 internalPlayerId=180
+Client connected. playerId=181 startX=905 startY=870
+Login playerName=load_00180 internalPlayerId=181
+Client connected. playerId=182 startX=910 startY=870
+Login playerName=load_00181 internalPlayerId=182
+Client connected. playerId=183 startX=915 startY=870
+Login playerName=load_00182 internalPlayerId=183
+Client connected. playerId=184 startX=920 startY=870
+Login playerName=load_00183 internalPlayerId=184
+Client connected. playerId=185 startX=925 startY=870
+Login playerName=load_00184 internalPlayerId=185
+Client connected. playerId=186 startX=930 startY=870
+Login playerName=load_00185 internalPlayerId=186
+Client connected. playerId=187 startX=935 startY=870
+Login playerName=load_00186 internalPlayerId=187
+Client connected. playerId=188 startX=940 startY=870
+Login playerName=load_00187 internalPlayerId=188
+Client connected. playerId=189 startX=945 startY=870
+Login playerName=load_00188 internalPlayerId=189
+Client connected. playerId=190 startX=950 startY=870
+Login playerName=load_00189 internalPlayerId=190
+Client connected. playerId=191 startX=955 startY=870
+Login playerName=load_00190 internalPlayerId=191
+Client connected. playerId=192 startX=960 startY=870
+Login playerName=load_00191 internalPlayerId=192
+Client connected. playerId=193 startX=965 startY=870
+Login playerName=load_00192 internalPlayerId=193
+Client connected. playerId=194 startX=970 startY=870
+Login playerName=load_00193 internalPlayerId=194
+Client connected. playerId=195 startX=975 startY=870
+Login playerName=load_00194 internalPlayerId=195
+Client connected. playerId=196 startX=980 startY=870
+Login playerName=load_00195 internalPlayerId=196
+Client connected. playerId=197 startX=985 startY=870
+Login playerName=load_00196 internalPlayerId=197
+Client connected. playerId=198 startX=990 startY=870
+Login playerName=load_00197 internalPlayerId=198
+Client connected. playerId=199 startX=995 startY=870
+Login playerName=load_00198 internalPlayerId=199
+Client connected. playerId=200 startX=800 startY=875
+Login playerName=load_00199 internalPlayerId=200
+Client disconnected. playerId=9
+Client disconnected. playerId=20
+Client disconnected. playerId=31
+Client disconnected. playerId=4
+Client disconnected. playerId=42
+Client disconnected. playerId=15
+Client disconnected. playerId=53
+Client disconnected. playerId=113
+Client disconnected. playerId=124
+Client disconnected. playerId=75
+Client disconnected. playerId=64
+Client disconnected. playerId=102
+Client disconnected. playerId=167
+Client disconnected. playerId=171
+Client disconnected. playerId=37
+Client disconnected. playerId=86
+Client disconnected. playerId=108
+Client disconnected. playerId=48
+Client disconnected. playerId=97
+Client disconnected. playerId=26
+Client disconnected. playerId=70
+Client disconnected. playerId=140
+Client disconnected. playerId=10
+Client disconnected. playerId=135
+Client disconnected. playerId=168
+Client disconnected. playerId=172
+Client disconnected. playerId=76
+Client disconnected. playerId=114
+Client disconnected. playerId=145
+Client disconnected. playerId=87
+Client disconnected. playerId=154
+Client disconnected. playerId=69
+Client disconnected. playerId=130
+Client disconnected. playerId=59
+Client disconnected. playerId=32
+Client disconnected. playerId=43
+Client disconnected. playerId=153
+Client disconnected. playerId=157
+Client disconnected. playerId=103
+Client disconnected. playerId=65
+Client disconnected. playerId=54
+Client disconnected. playerId=81
+Client disconnected. playerId=149
+Client disconnected. playerId=92
+Client disconnected. playerId=5
+Client disconnected. playerId=16
+Client disconnected. playerId=27
+Client disconnected. playerId=131
+Client disconnected. playerId=38
+Client disconnected. playerId=11
+Client disconnected. playerId=49
+Client disconnected. playerId=136
+Client disconnected. playerId=82
+Client disconnected. playerId=161
+Client disconnected. playerId=33
+Client disconnected. playerId=93
+Client disconnected. playerId=18
+Client disconnected. playerId=169
+Client disconnected. playerId=173
+Client disconnected. playerId=119
+Client disconnected. playerId=22
+Client disconnected. playerId=109
+Client disconnected. playerId=71
+Client disconnected. playerId=44
+Client disconnected. playerId=104
+Client disconnected. playerId=120
+Client disconnected. playerId=66
+Client disconnected. playerId=98
+Client disconnected. playerId=6
+Client disconnected. playerId=146
+Client disconnected. playerId=17
+Client disconnected. playerId=88
+Client disconnected. playerId=177
+Client disconnected. playerId=126
+Client disconnected. playerId=55
+Client disconnected. playerId=28
+Client disconnected. playerId=39
+Client disconnected. playerId=181
+Client disconnected. playerId=110
+Client disconnected. playerId=115
+Client disconnected. playerId=50
+Client disconnected. playerId=150
+Client disconnected. playerId=61
+Client disconnected. playerId=83
+Client disconnected. playerId=99
+Client disconnected. playerId=137
+Client disconnected. playerId=12
+Client disconnected. playerId=132
+Client disconnected. playerId=121
+Client disconnected. playerId=56
+Client disconnected. playerId=94
+Client disconnected. playerId=23
+Client disconnected. playerId=142
+Client disconnected. playerId=178
+Client disconnected. playerId=45
+Client disconnected. playerId=78
+Client disconnected. playerId=182
+Client disconnected. playerId=162
+Client disconnected. playerId=29
+Client disconnected. playerId=127
+Client disconnected. playerId=116
+Client disconnected. playerId=105
+Client disconnected. playerId=67
+Client disconnected. playerId=155
+Client disconnected. playerId=179
+Client disconnected. playerId=184
+Client disconnected. playerId=180
+Client disconnected. playerId=185
+Client disconnected. playerId=170
+Client disconnected. playerId=186
+Client disconnected. playerId=21
+Client disconnected. playerId=125
+Client disconnected. playerId=193
+Client disconnected. playerId=60
+Client disconnected. playerId=176
+Client disconnected. playerId=141
+Client disconnected. playerId=190
+Client disconnected. playerId=158
+Client disconnected. playerId=72
+Client disconnected. playerId=197
+Client disconnected. playerId=183
+Client disconnected. playerId=198
+Client disconnected. playerId=199
+Client disconnected. playerId=200
+Client disconnected. playerId=191
+Client disconnected. playerId=175
+Client disconnected. playerId=189
+Client disconnected. playerId=194
+Client disconnected. playerId=195
+Client disconnected. playerId=1
+Client disconnected. playerId=196
+Client

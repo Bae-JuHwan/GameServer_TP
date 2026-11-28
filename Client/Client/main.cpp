@@ -1,6 +1,7 @@
 #include <SFML/Graphics.hpp>
 #include <algorithm>
 #include <array>
+#include <fstream>
 #include <iostream>
 #include <random>
 #include <string>
@@ -14,6 +15,7 @@
 #include "client_types.h"
 #include "combat_helpers.h"
 #include "input_helpers.h"
+#include "key_press_edges.h"
 #include "map.h"
 #include "monster_spawner.h"
 #include "network_client.h"
@@ -452,6 +454,22 @@ int main()
 	sf::String chatInput;
 	NetworkClient network;
 	network.Connect(serverAddress.c_str(), playerName.c_str());
+	std::ofstream inputLog("game-input.log");
+	inputLog << "connected=" << network.IsConnected() << std::endl;
+	KeyPressEdges<sf::Keyboard::KeyCount> keyPressEdges;
+	std::vector<sf::Event> inputEvents;
+	inputEvents.reserve(32);
+	const std::vector<sf::Keyboard::Key> actionKeys = {
+		sf::Keyboard::Num0, sf::Keyboard::Num1, sf::Keyboard::Num2,
+		sf::Keyboard::Num3, sf::Keyboard::Num4, sf::Keyboard::Num5,
+		sf::Keyboard::Num6, sf::Keyboard::Num7, sf::Keyboard::Num8,
+		sf::Keyboard::Numpad0, sf::Keyboard::Numpad1, sf::Keyboard::Numpad2,
+		sf::Keyboard::Numpad3, sf::Keyboard::Numpad4, sf::Keyboard::Numpad5,
+		sf::Keyboard::Numpad6, sf::Keyboard::Numpad7, sf::Keyboard::Numpad8,
+		sf::Keyboard::A, sf::Keyboard::C, sf::Keyboard::F, sf::Keyboard::S,
+		sf::Keyboard::Q, sf::Keyboard::E, sf::Keyboard::LShift, sf::Keyboard::RShift,
+		sf::Keyboard::Enter, sf::Keyboard::Escape, sf::Keyboard::BackSpace
+	};
 	sf::Clock moveClock;
 	sf::Clock animationClock;
 	sf::Clock chatDisplayClock;
@@ -494,8 +512,37 @@ int main()
 
 	while (window.isOpen()) {
 		const int frameMilliseconds = frameClock.restart().asMilliseconds();
+		inputEvents.clear();
+		std::array<bool, sf::Keyboard::KeyCount> eventSeen{};
 		sf::Event event;
 		while (window.pollEvent(event)) {
+			if (event.type == sf::Event::KeyPressed) {
+				const int key = static_cast<int>(event.key.code);
+				if (key >= 0 && key < sf::Keyboard::KeyCount) {
+					eventSeen[key] = true;
+					if (!keyPressEdges.AcceptEvent(key)) {
+						inputLog << "delayed_event_suppressed code=" << key << std::endl;
+						continue;
+					}
+				}
+				inputLog << "key_event code=" << key << " chat=" << chatActive
+					<< " focused=" << window.hasFocus() << " connected=" << network.IsConnected() << std::endl;
+			}
+			inputEvents.push_back(event);
+		}
+		for (const auto key : actionKeys) {
+			const bool down = sf::Keyboard::isKeyPressed(key);
+			if (keyPressEdges.NeedsEvent(key, down, eventSeen[key], window.hasFocus())) {
+				sf::Event recovered{};
+				recovered.type = sf::Event::KeyPressed;
+				recovered.key.code = key;
+				inputEvents.push_back(recovered);
+				inputLog << "recovered_key code=" << static_cast<int>(key)
+					<< " chat=" << chatActive << " connected=" << network.IsConnected() << std::endl;
+			}
+		}
+		for (const auto& event : inputEvents) {
+			if (!window.isOpen()) break;
 			if (event.type == sf::Event::Closed) {
 				window.close();
 			}
@@ -580,6 +627,9 @@ int main()
 						static_cast<short>(playerX),
 						static_cast<short>(playerY),
 						0);
+					inputLog << "action=map key=" << static_cast<int>(event.key.code)
+						<< " x=" << playerX << " y=" << playerY
+						<< " connected=" << network.IsConnected() << std::endl;
 				}
 			}
 			else if (event.type == sf::Event::KeyPressed && !chatActive && event.key.code == sf::Keyboard::C) {
@@ -596,6 +646,8 @@ int main()
 					playerAttackFrame = 0;
 					playerAttackClock.restart();
 					network.SendAttack(playerDirection);
+					inputLog << "action=attack direction=" << playerDirection
+						<< " connected=" << network.IsConnected() << std::endl;
 				}
 			}
 			else if (event.type == sf::Event::KeyPressed && !chatActive && event.key.code == sf::Keyboard::F) {

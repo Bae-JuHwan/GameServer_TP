@@ -1,4 +1,5 @@
-﻿#include "server_network.h"
+#include "server_network.h"
+#include "load_test_metrics.h"
 
 #include "database.h"
 #include "packet_utils.h"
@@ -9,6 +10,7 @@
 #include <algorithm>
 #include <chrono>
 #include <cstdlib>
+#include <cstring>
 #include <initializer_list>
 #include <iostream>
 #include <memory>
@@ -16,6 +18,20 @@
 #include <unordered_set>
 
 namespace {
+	int ClientPacketSize(PACKET_TYPE type)
+	{
+		switch (type) {
+		case C2S_LOGIN: return sizeof(C2S_Login);
+		case C2S_MOVE: return sizeof(C2S_Move);
+		case C2S_CHAT: return sizeof(C2S_Chat);
+		case C2S_ATTACK: return sizeof(C2S_Attack);
+		case C2S_TELEPORT: return sizeof(C2S_Teleport);
+		case C2S_INTERACT: return sizeof(C2S_Interact);
+		case C2S_SKILL: return sizeof(C2S_Skill);
+		case C2S_LOGOUT: return sizeof(C2S_Logout);
+		default: return 0;
+		}
+	}
 	constexpr int BufferSize = 512;
 	constexpr int MonsterViewSize = 20;
 	constexpr int MonsterViewRadius = MonsterViewSize / 2;
@@ -938,11 +954,17 @@ namespace {
 
 void HandleClient(SOCKET clientSocket, int playerId)
 {
+	StartClientSender(clientSocket);
 	char buffer[BufferSize]{};
 	std::shared_ptr<ClientState> state = std::make_shared<ClientState>();
 	state->socket = clientSocket;
 	state->playerId = playerId;
-	RandomOpenPosition(state->x, state->y);
+	if (LoadTestMode()) {
+        // Deterministic, separated town positions; normal login collision checks remain.
+        state->x = static_cast<short>(800 + (playerId % 40) * 5);
+        state->y = static_cast<short>(850 + (playerId / 40) * 5);
+        while (IsBlockedTile(state->x, state->y)) ++state->x;
+    } else RandomOpenPosition(state->x, state->y);
 	for (int attempt = 0; attempt < 1000 && (IsMonsterAt(state->x, state->y) || IsNpcAt(state->x, state->y)); ++attempt) {
 		RandomOpenPosition(state->x, state->y);
 	}
@@ -955,20 +977,27 @@ void HandleClient(SOCKET clientSocket, int playerId)
 	std::cout << "Client connected. playerId=" << playerId
 		<< " startX=" << state->x << " startY=" << state->y << '\n';
 
+	int buffered = 0;
 	while (true) {
-		const int received = recv(clientSocket, buffer, sizeof(buffer), 0);
+		const int received = recv(clientSocket, buffer + buffered, sizeof(buffer) - buffered, 0);
 		if (received <= 0) {
 			break;
 		}
 
+		const int available = buffered + received;
 		int offset = 0;
-		while (offset < received) {
+		bool valid = true;
+		while (available - offset >= 5) {
 			const unsigned char packetSize = static_cast<unsigned char>(buffer[offset]);
-			if (packetSize == 0 || offset + packetSize > received) {
+			PACKET_TYPE type;
+			std::memcpy(&type, buffer + offset + 1, sizeof(type));
+			if (packetSize < 5 || packetSize != ClientPacketSize(type)) {
+				valid = false;
 				break;
 			}
-
-			const PACKET_TYPE type = *reinterpret_cast<PACKET_TYPE*>(buffer + offset + 1);
+			if (offset + packetSize > available) {
+				break;
+			}
 
 			switch (type) {
 			case C2S_LOGIN: {
@@ -1024,6 +1053,7 @@ void HandleClient(SOCKET clientSocket, int playerId)
 				break;
 			}
 			case C2S_MOVE: {
+                MoveMeasurement measurement(playerId);
 				const C2S_Move* packet = reinterpret_cast<const C2S_Move*>(buffer + offset);
 				if (IsMovePathBlocked(state->x, state->y, packet->x, packet->y)) {
 					SendMoveObject(clientSocket, playerId, state->x, state->y, 0);
@@ -1031,21 +1061,28 @@ void HandleClient(SOCKET clientSocket, int playerId)
 				}
 
 				{
+                    const auto waiting = MetricsClock::now();
 					std::lock_guard<std::mutex> lock(clientsMutex);
+                    MoveLockMeasurement lockMeasurement(measurement, waiting);
 					if (IsPlayerMovePathBlocked(state->x, state->y, packet->x, packet->y, state->playerId)) {
 						SendMoveObject(clientSocket, playerId, state->x, state->y, 0);
 						break;
 					}
 
+					measurement.accepted = true;
 					state->x = packet->x;
 					state->y = packet->y;
+					const auto broadcastStart = MetricsClock::now();
 					BroadcastMoveObject(playerId, state->x, state->y, packet->move_time);
+					measurement.broadcastMs = Milliseconds(MetricsClock::now() - broadcastStart);
 					if (TryConsumePotion(*state)) {
 						BroadcastStatusChange(state->playerId, state->hp, state->maxHp, state->exp, state->level, state->hasDash);
 					}
+					const auto visibilityStart = MetricsClock::now();
 					SyncVisibleMonsters(*state);
 					SyncVisiblePotions(*state);
 					SyncVisibleNpcs(*state);
+					measurement.visibilityMs = Milliseconds(MetricsClock::now() - visibilityStart);
 				}
 				SavePlayerIfConnected(*state);
 				break;
@@ -1109,6 +1146,7 @@ void HandleClient(SOCKET clientSocket, int playerId)
 					BroadcastRemoveObject(playerId);
 				}
 				RemoveClient(state);
+				StopClientSender(clientSocket);
 				closesocket(clientSocket);
 				return;
 			default:
@@ -1118,6 +1156,9 @@ void HandleClient(SOCKET clientSocket, int playerId)
 
 			offset += packetSize;
 		}
+		if (!valid) break;
+		buffered = available - offset;
+		std::memmove(buffer, buffer + offset, buffered);
 	}
 
 	std::cout << "Client disconnected. playerId=" << playerId << '\n';
@@ -1127,5 +1168,6 @@ void HandleClient(SOCKET clientSocket, int playerId)
 		BroadcastRemoveObject(playerId);
 	}
 	RemoveClient(state);
+	StopClientSender(clientSocket);
 	closesocket(clientSocket);
 }

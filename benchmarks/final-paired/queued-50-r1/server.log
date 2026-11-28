@@ -1,0 +1,204 @@
+Server listening on port 3500
+Spawned 8000 potions.
+Spawned 4 town NPCs.
+READY load_test=1 monsters=82000 potions=8000 npcs=4
+Client connected. playerId=1 startX=805 startY=850
+Login playerName=load_00000 internalPlayerId=1
+Client connected. playerId=2 startX=810 startY=850
+Login playerName=load_00001 internalPlayerId=2
+Client connected. playerId=3 startX=815 startY=850
+Login playerName=load_00002 internalPlayerId=3
+Client connected. playerId=4 startX=820 startY=850
+Login playerName=load_00003 internalPlayerId=4
+Client connected. playerId=5 startX=825 startY=850
+Login playerName=load_00004 internalPlayerId=5
+Client connected. playerId=6 startX=830 startY=850
+Login playerName=load_00005 internalPlayerId=6
+Client connected. playerId=7 startX=835 startY=850
+Login playerName=load_00006 internalPlayerId=7
+Client connected. playerId=8 startX=840 startY=850
+Login playerName=load_00007 internalPlayerId=8
+Client connected. playerId=9 startX=845 startY=850
+Login playerName=load_00008 internalPlayerId=9
+Client connected. playerId=10 startX=850 startY=850
+Login playerName=load_00009 internalPlayerId=10
+Client connected. playerId=11 startX=855 startY=850
+Login playerName=load_00010 internalPlayerId=11
+Client connected. playerId=12 startX=860 startY=850
+Login playerName=load_00011 internalPlayerId=12
+Client connected. playerId=13 startX=865 startY=850
+Login playerName=load_00012 internalPlayerId=13
+Client connected. playerId=14 startX=870 startY=850
+Login playerName=load_00013 internalPlayerId=14
+Client connected. playerId=15 startX=875 startY=850
+Login playerName=load_00014 internalPlayerId=15
+Client connected. playerId=16 startX=880 startY=850
+Login playerName=load_00015 internalPlayerId=16
+Client connected. playerId=17 startX=885 startY=850
+Login playerName=load_00016 internalPlayerId=17
+Client connected. playerId=18 startX=890 startY=850
+Login playerName=load_00017 internalPlayerId=18
+Client connected. playerId=19 startX=895 startY=850
+Login playerName=load_00018 internalPlayerId=19
+Client connected. playerId=20 startX=900 startY=850
+Login playerName=load_00019 internalPlayerId=20
+Client connected. playerId=21 startX=905 startY=850
+Login playerName=load_00020 internalPlayerId=21
+Client connected. playerId=22 startX=910 startY=850
+Login playerName=load_00021 internalPlayerId=22
+Client connected. playerId=23 startX=915 startY=850
+Login playerName=load_00022 internalPlayerId=23
+Client connected. playerId=24 startX=920 startY=850
+Login playerName=load_00023 internalPlayerId=24
+Client connected. playerId=25 startX=925 startY=850
+Login playerName=load_00024 internalPlayerId=25
+Client connected. playerId=26 startX=930 startY=850
+Login playerName=load_00025 internalPlayerId=26
+Client connected. playerId=27 startX=935 startY=850
+Login playerName=load_00026 internalPlayerId=27
+Client connected. playerId=28 startX=940 startY=850
+Login playerName=load_00027 internalPlayerId=28
+Client connected. playerId=29 startX=945 startY=850
+Login playerName=load_00028 internalPlayerId=29
+Client connected. playerId=30 startX=950 startY=850
+Login playerName=load_00029 internalPlayerId=30
+Client connected. playerId=31 startX=955 startY=850
+Login playerName=load_00030 internalPlayerId=31
+Client connected. playerId=32 startX=960 startY=850
+Login playerName=load_00031 internalPlayerId=32
+Client connected. playerId=33 startX=965 startY=850
+Login playerName=load_00032 internalPlayerId=33
+Client connected. playerId=34 startX=970 startY=850
+Login playerName=load_00033 internalPlayerId=34
+Client connected. playerId=35 startX=975 startY=850
+Login playerName=load_00034 internalPlayerId=35
+Client connected. playerId=36 startX=980 startY=850
+Login playerName=load_00035 internalPlayerId=36
+Client connected. playerId=37 startX=985 startY=850
+Login playerName=load_00036 internalPlayerId=37
+Client connected. playerId=38 startX=990 startY=850
+Login playerName=load_00037 internalPlayerId=38
+Client connected. playerId=39 startX=995 startY=850
+Login playerName=load_00038 internalPlayerId=39
+Client connected. playerId=40 startX=800 startY=855
+Login playerName=load_00039 internalPlayerId=40
+Client connected. playerId=41 startX=805 startY=855
+Login playerName=load_00040 internalPlayerId=41
+Client connected. playerId=42 startX=810 startY=855
+Login playerName=load_00041 internalPlayerId=42
+Client connected. playerId=43 startX=815 startY=855
+Login playerName=load_00042 internalPlayerId=43
+Client connected. playerId=44 startX=820 startY=855
+Login playerName=load_00043 internalPlayerId=44
+Client connected. playerId=45 startX=825 startY=855
+Login playerName=load_00044 internalPlayerId=45
+Client connected. playerId=46 startX=830 startY=855
+Login playerName=load_00045 internalPlayerId=46
+Client connected. playerId=47 startX=835 startY=855
+Login playerName=load_00046 internalPlayerId=47
+Client connected. playerId=48 startX=840 startY=855
+Login playerName=load_00047 internalPlayerId=48
+Client connected. playerId=49 startX=845 startY=855
+Login playerName=load_00048 internalPlayerId=49
+Client connected. playerId=50 startX=850 startY=855
+Login playerName=load_00049 internalPlayerId=50
+Client disconnected. playerId=46
+Client disconnected. playerId=3
+Client disconnected. playerId=20
+Client disconnected. playerId=5
+Client disconnected. playerId=37
+Sender stopped queue_peak_bytes=Client disconnected. playerId=22
+1603 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=307 overflows=0 send_failures=0
+Client disconnected. playerId=7
+Sender stopped queue_peak_bytes=199 overflows=0 send_failures=0
+Client disconnected. playerId=41
+Client disconnected. playerId=16
+Sender stopped queue_peak_bytes=2251 overflows=0 send_failures=0
+Client disconnected. playerId=31
+Sender stopped queue_peak_bytes=2035 overflows=0 send_failures=0
+Client disconnected. playerId=26
+Client disconnected. playerId=11
+Sender stopped queue_peak_bytes=1117 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=631 overflows=0 send_failures=1
+Sender stopped queue_peak_bytes=1225 overflows=0 send_failures=0
+Client disconnected. playerId=50
+Client disconnected. playerId=35
+Sender stopped queue_peak_bytes=1441 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=415 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=1927 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=1333 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=901 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=2737 overflows=0 send_failures=0
+Client disconnected. playerId=39
+Client disconnected. playerId=28
+Client disconnected. playerId=43
+Client disconnected. playerId=24
+Sender stopped queue_peak_bytes=2359 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=1549 overflows=0 send_failures=0
+Client disconnected. playerId=9
+Client disconnected. playerId=13
+Sender stopped queue_peak_bytes=523 overflows=0 send_failures=1
+Sender stopped queue_peak_bytes=739 overflows=0 send_failures=1
+Client disconnected. playerId=15
+Client disconnected. playerId=30
+Client disconnected. playerId=47
+Sender stopped queue_peak_bytes=2143 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=Sender stopped queue_peak_bytes=2251 overflows=0 send_failures=01333 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=847 overflows=0 send_failures=1
+Sender stopped queue_peak_bytes=1657 overflows=0 send_failures=0
+
+Client disconnected. playerId=32
+Client disconnected. playerId=17
+Client disconnected. playerId=4
+Sender stopped queue_peak_bytes=486 overflows=0 send_failures=0
+Client disconnected. playerId=19
+Client disconnected. playerId=36
+Sender stopped queue_peak_bytes=1063 overflows=0 send_failures=0
+Client disconnected. playerId=45
+Sender stopped queue_peak_bytes=1981 overflows=0 send_failures=0
+Client disconnected. playerId=49
+Sender stopped queue_peak_bytes=1765 overflows=0 send_failures=0
+Client disconnected. playerId=21
+Sender stopped queue_peak_bytes=253 overflows=0 send_failures=0
+Client disconnected. playerId=6
+Sender stopped queue_peak_bytes=2683 overflows=0 send_failures=1
+Sender stopped queue_peak_bytes=2467 overflows=0 send_failures=0
+Client disconnected. playerId=2
+Sender stopped queue_peak_bytes=1171 overflows=0 send_failures=0
+Client disconnected. playerId=34
+Sender stopped queue_peak_bytes=145 overflows=0 send_failures=1
+Client disconnected. playerId=40
+Sender stopped queue_peak_bytes=1873 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=361 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=1387 overflows=0 send_failures=0
+Client disconnected. playerId=10
+Client disconnected. playerId=25
+Sender stopped queue_peak_bytes=577 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=1387 overflows=0 send_failures=0
+Client disconnected. playerId=14
+Client disconnected. playerId=23
+Client disconnected. playerId=8
+Sender stopped queue_peak_bytes=793 overflows=0 send_failures=0
+Client disconnected. playerId=1
+Sender stopped queue_peak_bytes=1279 overflows=0 send_failures=0
+Client disconnected. playerId=29
+Sender stopped queue_peak_bytes=469 overflows=0 send_failures=0
+Client disconnected. playerId=38
+Sender stopped queue_peak_bytes=119 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=1603 overflows=0 send_failures=1
+Client disconnected. playerId=42
+Sender stopped queue_peak_bytes=1350 overflows=0 send_failures=0
+Client disconnected. playerId=44
+Sender stopped queue_peak_bytes=2305 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=2413 overflows=0 send_failures=0
+Client disconnected. playerId=33
+Client disconnected. playerId=18
+Sender stopped queue_peak_bytes=1819 overflows=0 send_failures=0
+Client disconnected. playerId=27
+Sender stopped queue_peak_bytes=1009 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=1495 overflows=Client disconnected. playerId=48
+0 send_failures=0
+Client disconnected. playerId=12
+Sender stopped queue_peak_bytes=2629 overflows=0 send_failures=0
+Sender stopped queue_peak_bytes=685 overflows=0 send_failures=0
